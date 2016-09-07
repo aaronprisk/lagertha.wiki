@@ -2,8 +2,10 @@
 * Improved group management
 * Better scaling for mobile interface 
 * Better user management
+* Desktop indicator support for Lagertha Client
 
 **VERSION - 1.00**
+* Simple installer for Lagertha Server/Client
 * Full host search functionality
 * Device power Module
 * Better host details page
